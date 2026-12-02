@@ -33,5 +33,5 @@ SMTP callout (recipient verification), as paid verifiers run it: reply class (RF
 
 <!-- used-by: made by record.mjs --write; do not edit -->
 - [Four verdicts: `valid`, `invalid`, `catch_all`, `risky`; only the first two are facts](../decisions/2026-09-22-four-verdicts.md)
-- [Catch-all: the random address alone on a fresh conversation, cached per domain for a day](../decisions/2026-09-25-catch-all-fresh-conversation.md)
+- [Catch-all probe: random address on a fresh conversation, cached a day](../decisions/2026-09-25-catch-all-fresh-conversation.md)
 <!-- /used-by -->
