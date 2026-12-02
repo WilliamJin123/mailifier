@@ -1,5 +1,5 @@
 ---
-title: "Catch-all: the random address alone on a fresh conversation, cached per domain for a day"
+title: "Catch-all probe: random address on a fresh conversation, cached a day"
 status: current
 date: 2026-09-25
 area: Runtime

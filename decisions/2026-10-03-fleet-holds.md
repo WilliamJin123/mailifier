@@ -1,5 +1,5 @@
 ---
-title: "Back off by fleet: a day after a reputation-list refusal, an hour after a silent host"
+title: "Fleet backoff: a day after a blocklist refusal, an hour after silence"
 status: current
 date: 2026-10-03
 area: Outside

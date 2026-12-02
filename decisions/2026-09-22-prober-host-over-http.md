@@ -1,5 +1,5 @@
 ---
-title: "One host with port 25 open serves probes over HTTP; callers use `RemoteProbe`"
+title: "Prober host over HTTP: port 25 on one box, `RemoteProbe` callers"
 status: current
 date: 2026-09-22
 area: Runtime

@@ -1,5 +1,5 @@
 ---
-title: "One conversation per MX host with a gap; parallel lanes only for big shared fleets"
+title: "One SMTP conversation per MX host; lanes only for big fleets"
 status: current
 date: 2026-09-22
 area: Outside

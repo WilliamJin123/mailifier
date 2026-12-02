@@ -1,5 +1,5 @@
 ---
-title: "Catch-all: a second `RCPT` to a random local part in the same conversation"
+title: "Catch-all probe: a second `RCPT` to a random local part"
 status: replaced
 date: 2026-09-22
 area: Runtime

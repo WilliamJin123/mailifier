@@ -57,6 +57,6 @@ The mechanisms the cards name, explained step by step.
 
 ### Runtime
 
-- 2026-09-22 [Catch-all: a second `RCPT` to a random local part in the same conversation](decisions/2026-09-22-catch-all-second-rcpt.md) → 2026-09-25 [Catch-all: the random address alone on a fresh conversation, cached per domain for a day](decisions/2026-09-25-catch-all-fresh-conversation.md) (current)
+- 2026-09-22 [Catch-all probe: a second `RCPT` to a random local part](decisions/2026-09-22-catch-all-second-rcpt.md) → 2026-09-25 [Catch-all probe: random address on a fresh conversation, cached a day](decisions/2026-09-25-catch-all-fresh-conversation.md) (current)
 
 <!-- /timeline -->

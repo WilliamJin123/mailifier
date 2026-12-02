@@ -1,5 +1,5 @@
 ---
-title: "Two stages: a free local check (syntax, typos, disposable, MX) before any socket"
+title: "Two-stage check: free local checks before any socket"
 status: current
 date: 2026-09-22
 area: Runtime
