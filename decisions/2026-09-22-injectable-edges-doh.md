@@ -1,5 +1,5 @@
 ---
-title: "Every network edge injectable; DNS over HTTPS; one runtime dependency"
+title: "Dependency-injected network edges; DNS over HTTPS; one runtime dependency"
 status: current
 date: 2026-09-22
 area: Runtime

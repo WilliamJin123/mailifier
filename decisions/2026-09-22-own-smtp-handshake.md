@@ -1,5 +1,5 @@
 ---
-title: "Verify addresses with our own SMTP handshake, not a paid verifier"
+title: "Verify addresses with our own SMTP RCPT probe, not a paid verifier"
 status: current
 date: 2026-09-22
 area: Outside

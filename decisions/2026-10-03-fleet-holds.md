@@ -19,7 +19,7 @@ Not recorded.
 
 ## Choice
 
-Fleet = the MX's registrable domain by the public suffix list (`fleetOf`, tldts, 10-06). A refusal naming a reputation list holds the fleet for a day (`listedHoldMs`); queued probes answer `risky` / `blocked` without a connection. A host where no MX name connects is held an hour (`silentHoldMs`); a client waiting past 60 s throws `RemoteProbeTimeout`.
+Fleet = the MX's registrable domain by the public suffix list (`fleetOf`, tldts, 10-06). A refusal naming a blocklist opens the fleet's circuit breaker for a day (`listedHoldMs`); queued probes answer `risky` / `blocked` without a connection. A host where no MX name connects is held an hour (`silentHoldMs`); a client waiting past 60 s throws `RemoteProbeTimeout`.
 
 ## When to switch
 

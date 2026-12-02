@@ -19,7 +19,7 @@ Not recorded.
 
 ## Choice
 
-Per MX host: one conversation at a time, `PROBE_HOST_GAP_MS` (1.5 s) between. At most 3 MX hosts per address. Google, Microsoft, Proofpoint and Mimecast front thousands of domains under one host name, so `PROBE_BIG_HOST_LANES` (09-25) gives them N lanes, each with its own gap.
+Per MX host: concurrency limit 1, minimum delay `PROBE_HOST_GAP_MS` (1.5 s). At most 3 MX hosts per address. Google, Microsoft, Proofpoint and Mimecast front thousands of domains under one host name, so `PROBE_BIG_HOST_LANES` (09-25) gives them N lanes, each with its own gap.
 
 ## When to switch
 

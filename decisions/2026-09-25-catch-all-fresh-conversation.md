@@ -19,7 +19,7 @@ Not recorded.
 
 ## Choice
 
-The second `RCPT` still runs; when it gives no answer, `askRandomAlone` opens a new conversation for the random address. `CatchAllMemory` keeps the answer per domain (1-day TTL). Both fail: `risky` / `catch_all_unknown` ([how](../how-it-works/rcpt-verdicts.md)).
+The second `RCPT` still runs; when it gives no answer, `askRandomAlone` opens a new conversation for the random address. `CatchAllMemory` is a TTL cache (1 day) of the answer per domain. Both fail: `risky` / `catch_all_unknown` ([how](../how-it-works/rcpt-verdicts.md)).
 
 ## When to switch
 

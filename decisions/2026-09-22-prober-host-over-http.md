@@ -19,7 +19,7 @@ Not recorded.
 
 ## Choice
 
-The package's own server on a VPS (two RackNerd boxes behind Caddy). Bearer auth; `PROBE_MAX_IN_FLIGHT` (8), past it 429; `RemoteProbe` retries a 429 for ~1 min. Both `SmtpProbe` and `RemoteProbe` implement `MailboxProbe`, so the caller never knows which it has. `dist/mailifier.mjs` is the whole server in one file.
+The package's own server on a VPS (two RackNerd boxes behind Caddy). Bearer auth; `PROBE_MAX_IN_FLIGHT` (8), load shedding with 429 past it; `RemoteProbe` retries a 429 for ~1 min. `RemoteProbe` is a remote proxy for `SmtpProbe`: both implement `MailboxProbe`, so the caller never knows which it has. `dist/mailifier.mjs` is the whole server in one file.
 
 ## When to switch
 

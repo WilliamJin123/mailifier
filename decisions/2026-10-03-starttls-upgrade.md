@@ -1,5 +1,5 @@
 ---
-title: "Upgrade to TLS when `EHLO` offers `STARTTLS`; certificates not checked"
+title: "Opportunistic TLS when `EHLO` offers `STARTTLS`; certificates not checked"
 status: current
 date: 2026-10-03
 area: Outside
