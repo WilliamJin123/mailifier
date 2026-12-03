@@ -28,9 +28,11 @@ Each card in `decisions/` is one hard-to-change choice (an ADR). This page is th
 - **AQ-11 Tenant isolation** N/A: one bearer token per server; no tenant data.
 - **AQ-12 Format changes** `Verdict` = `result`, a one-word `reason`, the transcript; versioned by semver on npm [verdicts](decisions/2026-09-22-four-verdicts.md).
 
+- **AQ-20 Partitioning** Work by MX host: one queue each, lanes for big fleets [per host](decisions/2026-09-22-one-conversation-per-host.md). No stored data to split.
+
 ## Outside
 
-- **AQ-13 Outside services** Mail servers on port 25, with STARTTLS when offered [TLS](decisions/2026-10-03-starttls-upgrade.md); Cloudflare DoH [edges](decisions/2026-09-22-injectable-edges-doh.md).
+- **AQ-13 Outside services** Mail servers on port 25, with STARTTLS when offered [TLS](decisions/2026-10-03-starttls-upgrade.md); Cloudflare DoH [edges](decisions/2026-09-22-injectable-edges-doh.md). Catch-all test: a random `RCPT` [probe](decisions/2026-09-22-catch-all-second-rcpt.md), a fresh conversation if refused [retry](decisions/2026-09-25-catch-all-fresh-conversation.md).
 - **AQ-14 Caps** 8 calls in flight, then 429 [host](decisions/2026-09-22-prober-host-over-http.md). Per MX: one at a time, a gap, 3 MX hosts an address [per host](decisions/2026-09-22-one-conversation-per-host.md). A listed fleet: a day off [holds](decisions/2026-10-03-fleet-holds.md).
 - **AQ-15 Secrets** `PROBE_TOKEN` (bearer) on the server; wren keeps it in SSM [host](decisions/2026-09-22-prober-host-over-http.md).
 - **AQ-16 Human approval** N/A: no step waits on a person.
@@ -47,7 +49,7 @@ The mechanisms the cards name, explained step by step.
 
 <!-- notes: made by record.mjs --write; do not edit -->
 
-- [Reading a verdict from the RCPT reply: reply classes, enhanced codes, the catch-all probe](how-it-works/rcpt-verdicts.md): The first MX that will talk decides. A 2xx to the real address is `valid` only if a random address at the same domain is refused; a 5xx is `invalid` only when its enhanced code says the mailbox is bad (5.1.x) or disabled (5.2.1). Everything else is `risky`, with a reason.
+- [Reading a verdict from the RCPT reply: reply classes, enhanced codes, the catch-all probe](how-it-works/rcpt-verdicts.md): The first MX that will talk decides. A 2xx to the real address is `valid` only if a random address at the same domain is refused; a 5xx is `invalid` when its enhanced code says the mailbox is bad (5.1.x) or disabled (5.2.1), or its text is a known no-such-user phrase. Everything else is `risky`, with a reason.
 
 <!-- /notes -->
 
@@ -55,8 +57,6 @@ The mechanisms the cards name, explained step by step.
 
 <!-- timeline: made by record.mjs --write; do not edit -->
 
-### Runtime
-
-- 2026-09-22 [Catch-all probe: a second `RCPT` to a random local part](decisions/2026-09-22-catch-all-second-rcpt.md) → 2026-09-25 [Catch-all probe: random address on a fresh conversation, cached a day](decisions/2026-09-25-catch-all-fresh-conversation.md) (current)
+Every choice as problem → card: [TIMELINE.md](TIMELINE.md).
 
 <!-- /timeline -->

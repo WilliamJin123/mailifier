@@ -3,7 +3,8 @@ title: "Catch-all probe: random address on a fresh conversation, cached a day"
 status: current
 date: 2026-09-25
 area: Runtime
-replaces: [2026-09-22-catch-all-second-rcpt]
+replaces: []
+extends: [2026-09-22-catch-all-second-rcpt]
 replaced_by: []
 covers: [src/smtp.ts]
 verified: 3949cc6

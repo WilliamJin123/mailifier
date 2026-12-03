@@ -5,7 +5,7 @@ verified: 3949cc6
 ---
 ## In one line
 
-The first MX that will talk decides. A 2xx to the real address is `valid` only if a random address at the same domain is refused; a 5xx is `invalid` only when its enhanced code says the mailbox is bad (5.1.x) or disabled (5.2.1). Everything else is `risky`, with a reason.
+The first MX that will talk decides. A 2xx to the real address is `valid` only if a random address at the same domain is refused; a 5xx is `invalid` when its enhanced code says the mailbox is bad (5.1.x) or disabled (5.2.1), or its text is a known no-such-user phrase. Everything else is `risky`, with a reason.
 
 ## The pattern
 
