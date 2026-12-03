@@ -15,7 +15,11 @@ A domain that accepts every address makes acceptance prove nothing.
 
 ## Options
 
-Not recorded.
+- A: a second `RCPT` to a random address in the same SMTP conversation (picked): one connection, the standard catch-all test.
+- B: a separate conversation for the random address: works where a host refuses a second `RCPT`, but a second connect per domain (added on 09-25 as the fallback).
+- C: a list of known catch-all domains: no probe, but stale and partial.
+
+Backfilled 12-03 from the card's own constraints; the design docs kept no comparison.
 
 ## Choice
 

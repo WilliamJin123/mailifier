@@ -15,7 +15,11 @@ Most bad addresses fail without asking a mail server.
 
 ## Options
 
-Not recorded.
+- A: two stages: free local checks (syntax, typosquats, disposable, MX, null MX) before any socket (picked).
+- B: probe every address: one path, but socket time and reputation spent on addresses that fail for free.
+- C: a paid verification API (ZeroBounce, NeverBounce): no port 25 to run, but per-address cost and data leaves us.
+
+Backfilled 12-03 from the card's own constraints; the design docs kept no comparison.
 
 ## Choice
 

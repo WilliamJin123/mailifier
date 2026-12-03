@@ -16,7 +16,11 @@ Hosts that refuse a second `RCPT` hid catch-all domains.
 
 ## Options
 
-Not recorded.
+- A: the random address on a fresh conversation when the second `RCPT` gets no answer, cached a day per domain (picked).
+- B: mark such domains `catch_all_unknown` with no second try: fewer connects, but catch-alls stay hidden.
+- C: send a real message and watch for a bounce: definitive, but a send to a stranger, slow, and it burns reputation.
+
+Backfilled 12-03 from the card's own constraints; the design docs kept no comparison.
 
 ## Choice
 

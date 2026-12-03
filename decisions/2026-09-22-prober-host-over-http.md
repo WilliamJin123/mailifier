@@ -15,7 +15,11 @@ Most clouds block outbound port 25; AWS refused to open it on EC2.
 
 ## Options
 
-Not recorded.
+- A: the prober on a VPS with port 25 open, behind HTTP with a bearer; `RemoteProbe` is a remote proxy with the same interface (picked): callers never know which they hold.
+- B: probe from AWS: one cloud, but AWS refused to open port 25.
+- C: a paid SMTP verification API: no box to run, but per-address cost and data leaves us.
+
+Backfilled 12-03 from the card's own constraints; the design docs kept no comparison.
 
 ## Choice
 

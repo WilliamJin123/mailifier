@@ -15,7 +15,11 @@ Tests with no sockets, and a server that runs in a container with no resolver.
 
 ## Options
 
-Not recorded.
+- A: inject the network edges (`dial`, `resolver`, `fetch`, `sleep`), DNS over HTTPS (picked): socket-free tests; runs where no resolver is set up.
+- B: Node's own `dns` and `net` with mocks per test: no wiring, but brittle module mocks, and a container's resolver to configure.
+- C: a full SMTP library (nodemailer's SMTP connection): protocol handled, but a large dependency for four commands and harder to script in tests.
+
+Backfilled 12-03 from the card's own constraints; the design docs kept no comparison.
 
 ## Choice
 
