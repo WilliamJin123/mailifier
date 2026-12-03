@@ -2,7 +2,7 @@
 
 Ask a mail server whether an address exists. No mail is ever sent.
 
-Why it is built this way: [ARCHITECTURE.md](ARCHITECTURE.md) and `decisions/`.
+Why it is built this way: [ARCHITECTURE.md](ARCHITECTURE.md) and `decisions/`. A new hard-to-change choice gets a card in the same commit (skill `canon:architecture-record`); `git push` names stale cards.
 
 This is the handshake the paid verification services run, from a host of yours:
 MX lookup → connect on port 25 → `EHLO` → `STARTTLS` when offered → `MAIL FROM` →
